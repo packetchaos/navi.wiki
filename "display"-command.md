@@ -1,3 +1,7 @@
+# Purpose
+
+The "display" command 
+
 ## Display - Common Information - 'display'
 
 All of the display commands send a basic 'GET' request to the applicable
