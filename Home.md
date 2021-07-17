@@ -7,20 +7,29 @@ in Cyber Exposure or Vulnerability Management.
     *** Use of this tool is subject to the terms and conditions identified below,
      and is not subject to any license agreement you may have with Tenable ***
 
-Tenable.io has a 5000 record limit so Navi utilizes the Export APIs.
+Tenable.io has a 5000 record limit so Navi utilizes the Export APIs, and all data is stored in a local SQLite DB in the directory where navi is run.
 
 ## Broad use-cases for Navi
-+  Automation enabler - Use simple commands to automate common tasks
++  Automation - Use simple commands to automate common tasks
     - Scanning from the command-line
+    - Remediation scanning - Single plugin/Vuln
     - Changing ACR values using Tags
     - Tagging assets based on plugin detections
     - Scheduling CSV Exports
+    - Disable/Enable users
 
-+ Exploring Vulnerability
++ Exploring Vulnerability and Asset data
     - Search for open ports
     - Search for CVEs 
     - Search for plugins that fired
     - Search for compliance results
+    - Find Docker containers or unknown webapps
+
++ Enhancing Tenable.io Data
+    - Tag assets for better reporting
+    - Adjust ACR values for more accurate risk in Lumin
+    - Tag Agent Groups for better reporting
+    - Migrate AWS tags to Tenable.io for BU Reporting
 
 
 
