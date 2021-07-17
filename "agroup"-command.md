@@ -1,8 +1,10 @@
+# Purpose
+
+The "agroup" command is used to create an Access Group which is used to restrict access to a group of assets. Grouping is the theme when trying to influence positive change in a risk based vulnerability management program.  Since Tagging is the natural way to group assets, it only makes since to add those to access groups for limiting access or keeping remediatiors in their lane.
+
+# Command Options
+
 ## Create Access Groups by Tags or Agent Groups - 'agroup'
-Grouping is the theme when trying to influence positive change in a risk
-based vulnerability management program.  Since Tagging is the natural
-way to group assets, it only makes since to add those to access groups for
-limiting access or keeping remediatiors in their lane.
 
    * --name TEXT   -->    Create an Access group with the following Name
    * -tag       -->       Create a Access Group by a Tag
@@ -20,3 +22,11 @@ limiting access or keeping remediatiors in their lane.
     navi agroup --name "My New Group" -tag --c "OS" --v "Linux" --user username@yourdomain -scanview
     
     navi agroup --name "My Other Group" --group "Linux" --usergroup "Linux Admins" -scan
+
+# Limits
+
+Currently all the options in navi for creating Access Groups use the Access Rules in Tenable.io which is limited to 1mb.  This turns out to be  about 1000 assets in most cases.
+
+# Potential Changes
+
+A tagging option has been added to the Access Group endpoint.  Right, if you use the "-tag" option navi will grab the associated UUIDs from the DB and create a Access Group rule based on UUIDs.  This will be eventually be changed to the "Tag" rule in Tenable.io.
