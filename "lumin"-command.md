@@ -1,8 +1,10 @@
-## Bulk Adjust ACRs based on a Tag - 'lumin'
+# Purpose
 
-Adjusting Asset Criticality using context is a key component of a risk based
-vulnerability management program.  Since Tagging is the foundation of grouping
-assets, it makes since to use these groupings to apply Asset criticality.
+Asset Criticality is one of the most important aspects of any Risk Based vulnerability program.  In Lumin, your Asset Criticality Score(ACR) is determined automatically without context.  Since the ACR calculation lacks network and business context it's important you have a scalable way to adjust the ACR value on your most important assets.
+
+# Command Options
+
+## Bulk Adjust ACRs based on a Tag - 'navi lumin'
 
    * --acr -->            The new ACR value (1-10)
    * --c -->              The Tag Category to use
@@ -14,12 +16,17 @@ assets, it makes since to use these groupings to apply Asset criticality.
    * -development', '-d' --> Add Development To ACR Change Reason(s)")
 
    
-### Note - ACR Exceptions?
-    Tag your assets with "NO:UPDATE" if you don't want to be affected by bulk ACR changes
+## Note - ACR Exceptions?
+
+There are some Assets that should be updated manually in special cases. The time it takes to update assets manually is worth preventing the hard work from being overwritten by a mistake or a bulk update to a group of tags.  To avoid this you can tag your assets with "NO:UPDATE" to protect them from bulk ACR changes
+
+### Tag your assets with "NO:UPDATE" if you don't want to be affected by bulk ACR changes
+
     Category = NO
     Value = UPDATE
    
-### ACR examples
+# Examples
+
     navi lumin --acr 10 --c "Applications" --v "Core Business" --note "Main application"
     
     navi lumin --acr 9 --c "Corporate Apps" --v "Jira" -d 
