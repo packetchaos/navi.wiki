@@ -4,7 +4,7 @@ Getting data out of Tenable.io is a crucial part of any VM program.  Navi has a 
 
 # Command Options
 
-### Export Asset, Agent, Consec, or Webapp Data - 'export'
+### Export Asset, Agent, Consec, or Webapp Data - 'navi export <option>'
 
    * assets -->   Export Assets data into CSV: IP, Hostname, FQDN, UUID, exposure, etc
    * agents -->   Export Asset data into CSV: IP, Last Connect, Last scanned, Status
