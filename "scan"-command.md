@@ -1,6 +1,18 @@
-## Scan Commands
+# Purpose
+
+You can't do much in Tenable.io without Vulnerability information. While scheduled scans are extremely effective they don't scale in a lot of scenarios.  The ability to automate a scan after another event is crucial in today's enterprise.  In addition, as a remediator, you may benefit from the quick nature of a command-line tool; scanning a group of assets for a single vulnerability.
+
+# Command Options
+
   * change  --> Change Ownership
-  * create  --> Quickly Scan a Target
+     * --who --> check what scans a current user owns before transferring the scans.
+     * --owner --> Current owner
+     * --new --> New user you are changing ownership to
+
+  * create TEXT --> Quickly Scan a Target
+     * --scanner --> scanner ID which will perform the scan
+     * --cred --> Credential UUID to be used during the scan
+
   * details --> Display Scan Details
   * hosts  -->  Display Hosts found by a scan
   * latest -->  Display the Latest scan information
