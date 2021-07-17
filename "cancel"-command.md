@@ -14,9 +14,10 @@ Sometimes you may need to cancel an export.
 
     navi cancel b05e85dc-d045-42e4-8c7d-68f67a2ef89a -a
 
-     navi cancel b05e85dc-d045-42e4-8c7d-68f67a2ef89a -v
+    navi cancel b05e85dc-d045-42e4-8c7d-68f67a2ef89a -v
 
 To Display exports which could be canceled
+
     navi display exports -a
 
     navi display exports -v 
