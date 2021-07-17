@@ -1,3 +1,9 @@
+# Purpose
+
+Getting data out of Tenable.io is a crucial part of any VM program.  Navi has a number of CSV exports to help communicate risk amongst different VM teams as well as providing a method of analyzing the VM and asset data outside of the Tenable.io platform.
+
+# Command Options
+
 ### Export Asset, Agent, Consec, or Webapp Data - 'export'
 
    * assets -->   Export Assets data into CSV: IP, Hostname, FQDN, UUID, exposure, etc
