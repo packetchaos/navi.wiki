@@ -1,3 +1,9 @@
+# Purpose
+
+The "delete" command is pretty obvious; it helps clean up mistakes or remove items from Tenable.io by deleting them.  This does not remove the item from the navi database so a 'navi update assets' will be required when removing things like assets and tags.
+
+# Command Options
+
 ## Delete an Object by an ID
 
   * agroup   -->   Delete an access group by UUID
@@ -26,3 +32,5 @@
     navi delete 6789 -policy
     
     navi delete bytag OS:linux 
+
+## Note: Assets that are deleted are not removed from the Tenable.io license per the Tenable.io licensing agreement.  Use the "navi network change" command to reduce the "Asset age-out" of a network to remove assets automatically from your license.  
