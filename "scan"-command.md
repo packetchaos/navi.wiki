@@ -1,5 +1,5 @@
 ## Scan Commands
-  * change   <p>Change Ownership</p>
+  * <p>change     Change Ownership</p>
   * create   Quickly Scan a Target
   * details  Display Scan Details
   * hosts    Display Hosts found by a scan
