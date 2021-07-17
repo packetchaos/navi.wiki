@@ -12,15 +12,21 @@ You can't do much in Tenable.io without Vulnerability information. While schedul
   * create TEXT --> Quickly Scan a Target
      * --scanner --> scanner ID which will perform the scan
      * --cred --> Credential UUID to be used during the scan
+     * --plugin TEXT   Plugin required for Remediation Scan
+     * -discovery      Scan using the Discovery Template
+     * --custom TEXT   Scan using a custom Scan Template
+     * --policy TEXT   Custom Policy ID to use for the scan
 
-  * details --> Display Scan Details
-  * hosts  -->  Display Hosts found by a scan
+  * details TEXT --> Display Scan Details using a Scan ID
+  * hosts TEXT -->  Display Hosts found by a Scan ID
   * latest -->  Display the Latest scan information
-  * pause  -->  Pause a running Scan
-  * resume -->  Resume a paused Scan
-  * start  -->  Start a valid Scan
-  * status -->  Get Scan Status
-  * stop   -->  Stop a Running Scan
+  * pause  TEXT -->  Pause a running Scan ID
+  * resume TEXT -->  Resume a paused Scan ID
+  * start  TEXT -->  Start a valid Scan ID
+  * status TEXT -->  Get Scan Status ID
+  * stop   TEXT -->  Stop a Running Scan ID
+
+# Examples
 
 ### Change Scanner Ownership
 
@@ -33,14 +39,7 @@ Then tansfer the scans owned by User A to User B
     navi scan change --owner "userA@your.login" --new "userB@your.login"
 
 
-### Create a Scan "scan create"
-* --plugin - Plugin required for Remediation Scan")
-* --cred - UUID of your intended credentials")
-* -discovery - Scan using the Discovery Template")
-* --custom - Scan using a custom Scan Template")
-* --scanner - help="Scanner ID")
-
-### Examples
+### Create a Scan Examples
 
     navi scan create 192.168.128.1 -scanner 123456
     
@@ -49,7 +48,7 @@ Then tansfer the scans owned by User A to User B
     navi scan create 192.168.128.2 -scanner <scanner id> --cred <cred uuid> --plugin <plugin>
 
 ### Workflow
-  * A basic Policy is used by default. Use -discovery or -custom alter
+  * A basic Policy is used by default. Use -discovery or -custom to alter
   * If -scanner option is missing you will be prompted to enter in your scanner ID after displaying your scanners
   * Scan will immediately kick off
 
@@ -68,3 +67,6 @@ Then tansfer the scans owned by User A to User B
 ### Find details of a certain scan
 
     navi scan details 13
+
+### Find hosts that responded to a certain scan
+    navi scan hosts 13
