@@ -3,7 +3,7 @@
 The "ip" command is used to find unknown information on knonwn assets.  Quickly explore vulnerabilities, compliance findings and informational findings on an asset with a simple command.  Asset information is crucial in deciding next steps in remediation activity.
 
 # Use Cases
-The majority of the options in the ip command are using the plugin output.
+The majority of the options in the ip command are searching for specific plugins or plugin output.
 This is the fastest way to get access to the most important data in vulnerability management and/or remediation activities.
 
 When you're trying to chase down a vulnerability or addressing risk on a certain asset, you have lots of questions about the asset.
