@@ -8,3 +8,10 @@ in Cyber Exposure or Vulnerability Management.
      and is not subject to any license agreement you may have with Tenable ***
 
 Tenable.io has a 5000 record limit so Navi utilizes the Export APIs.
+
+## Broad Use-cases for Navi
+*  Automation enabler - Use simple commands to automate common tasks
+** Scanning from the command-line
+** Changing ACR values using Tags
+** Tagging assets based on plugin detections
+
