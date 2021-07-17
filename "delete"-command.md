@@ -33,4 +33,6 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
     
     navi delete bytag OS:linux 
 
-## Note: Assets that are deleted are not removed from the Tenable.io license per the Tenable.io licensing agreement.  Use the "navi network change" command to reduce the "Asset age-out" of a network to remove assets automatically from your license.  
+## Note: 
+
+Assets that are deleted are not removed from the Tenable.io license per the Tenable.io licensing agreement.  Use the "navi network change" command to reduce the "Asset age-out" of a network to remove assets automatically from your license.  
