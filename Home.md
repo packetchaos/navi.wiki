@@ -16,7 +16,7 @@ Tenable.io has a 5000 record limit so Navi utilizes the Export APIs.
     - Tagging assets based on plugin detections
     - Scheduling CSV Exports
 
-+. Exploring Vulnerability
++ Exploring Vulnerability
     - Search for open ports
     - Search for CVEs 
     - Search for plugins that fired
