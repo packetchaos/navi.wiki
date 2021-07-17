@@ -21,7 +21,7 @@ Then tansfer the scans owned by User A to User B
     navi scan change --owner "userA@your.login" --new "userB@your.login"
 
 
-### Create a Scan
+### Create a Scan "scan create"
 * --plugin - Plugin required for Remediation Scan")
 * --cred - UUID of your intended credentials")
 * -discovery - Scan using the Discovery Template")
