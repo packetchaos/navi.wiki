@@ -29,4 +29,4 @@ Currently all the options in navi for creating Access Groups use the Access Rule
 
 # Potential Changes
 
-A tagging option has been added to the Access Group endpoint.  Right, if you use the "-tag" option navi will grab the associated UUIDs from the DB and create a Access Group rule based on UUIDs.  This will be eventually be changed to the "Tag" rule in Tenable.io.
+A tag option has been added to the Access Group endpoint.  Right now, if you use the "-tag" option, navi will grab the associated UUIDs from the DB and create an Access Group rule based on UUIDs.  This will eventually be changed to the "Tag" rule in Tenable.io, which will remove any limitations for the "-tag" option.  
