@@ -1,13 +1,10 @@
 # Purpose
 
-The "display" command 
+The "display" command is helping in getting basic information from Tenable.io. It is also great for confirming a change you made using navi.  For instance, if you added a user, is the user enabled?  
 
-## Display - Common Information - 'display'
+# Command Options
 
-All of the display commands send a basic 'GET' request to the applicable
-API endpoint and present the most useful data in a friendly format.  This
-command is great for confirming a change you made using navi.  For instance,
-if you added a user, is the user enabled?
+## Display - Common Information - 'display' 
 
   * scanners -->             List all of the Scanners</pre>
   * users         -->        List all of the Users
