@@ -1,6 +1,8 @@
-## IP address or UUID queries - 'ip'
-NOTE: 6.4.14 and later support using a UUID in addition to IP addresses.
+# Purpose
 
+The "ip" command is used to find unknown information on knonwn assets.  Quickly explore vulnerabilities, compliance findings and informational findings on an asset with a simple command.  Asset information is crucial in deciding next steps in remediation activity.
+
+# Use Cases
 The majority of the options in the ip command are using the plugin output.
 This is the fastest way to get access to the most important data in vulnerability management and/or remediation activities.
 
@@ -15,6 +17,11 @@ When you're trying to chase down a vulnerability or addressing risk on a certain
   * What are all of the "info" plugins on the asset? `navi ip 192.168.128.200 -info`
     
 All of these questions are answerable using the 'ip' command to discover asset related information very quickly.  If you have duplicate IP address space you will need to use a UUID instead.  You can use `navi display assets` to get an asset's UUID.
+
+# Command Options
+
+## IP address or UUID queries - 'navi ip'
+NOTE: 6.4.14 and later support using a UUID in addition to IP addresses.
 
   * --plugin TEXT --> Find Details on a particular plugin ID
   * -n -->            Netstat Established and Listening and Open Ports(requires verbosity)
