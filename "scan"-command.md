@@ -4,6 +4,7 @@ You can't do much in Tenable.io without Vulnerability information. While schedul
 
 # Command Options
 
+## Scan commands - 'navi scan'
   * change  --> Change Ownership
      * --who --> check what scans a current user owns before transferring the scans.
      * --owner --> Current owner
