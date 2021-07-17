@@ -1,14 +1,14 @@
 ## Scan Commands
-  * <p>change     Change Ownership</p>
-  * create   Quickly Scan a Target
-  * details  Display Scan Details
-  * hosts    Display Hosts found by a scan
-  * latest   Display the Latest scan information
-  * pause    Pause a running Scan
-  * resume   Resume a paused Scan
-  * start    Start a valid Scan
-  * status   Get Scan Status
-  * stop     Stop a Running Scan
+  * change  --> Change Ownership
+  * create  --> Quickly Scan a Target
+  * details --> Display Scan Details
+  * hosts  -->  Display Hosts found by a scan
+  * latest -->  Display the Latest scan information
+  * pause  -->  Pause a running Scan
+  * resume -->  Resume a paused Scan
+  * start  -->  Start a valid Scan
+  * status -->  Get Scan Status
+  * stop   -->  Stop a Running Scan
 
 ### Change Scanner Ownership
 
