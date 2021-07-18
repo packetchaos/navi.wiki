@@ -10,3 +10,11 @@ If you do not specify a "Scan ID" navi will download all of the completed scans 
   * --s TEXT -->        T.io Destination Secret Key
   * --limit INTEGER -->  Limit History download to a number of completed scans; default is 1
   * --scanid TEXT -->   Limit the Download to one scan ID
+
+# Examples
+
+    navi scan move --a 697cbb12a358606c673c95ccd8c8a8b23a2c7fe6cdfbc8kahsdkfhkashfdkasf --s 7457773f3d09c94e9c34308e8da54be9247ljajsdlfjlajsdflasldkfj
+
+    navi scan move --a 697cbb12a358606c673c95ccd8c8a8b23a2c7fe6cdfbc8kahsdkfhkashfdkasf --s 7457773f3d09c94e9c34308e8da54be9247ljajsdlfjlajsdflasldkfj --limit 10
+
+    navi scan move --a 697cbb12a358606c673c95ccd8c8a8b23a2c7fe6cdfbc8kahsdkfhkashfdkasf --s 7457773f3d09c94e9c34308e8da54be9247ljajsdlfjlajsdflasldkfj. -scanid 13
