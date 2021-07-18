@@ -29,4 +29,4 @@ Display assets in a network
 
 Move assets from one network to another by tag
 
-    navi network move --net 01eecc49-441b-473e-ae7c-51ffd5c177f7 --c "my tag category" --v "my tag value". --source 00000000-0000-0000-0000-000000000000
+    navi network move --net 01eecc49-441b-473e-ae7c-51ffd5c177f7 --c "my tag category" --v "my tag value" --source 00000000-0000-0000-0000-000000000000
