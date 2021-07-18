@@ -33,3 +33,7 @@ Create a Target group based on AWS assets private IPs
 Create a Target group based on AWS assets Public IPs
 
     navi tgroup --name "AWS Assets Public IPs" -aws -pub
+
+Migrate all of your Target Groups into Tags with the following format "target group type":"target group name"
+
+    navi tgroup -migrate
