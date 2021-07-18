@@ -18,10 +18,18 @@ Target groups are an additional way to scan a group of assets.  However, it is c
 
 # Examples
 
+Create a Target group by a Group of IP addresses or subnets
+
     navi tgroup --name "By IP" --ip "192.168.128.0/24, 192.168.56.1"
-    
+
+Create a target group based on AWS Assets found by the connector in the last 7 days
+
     navi tgroup --name "AWS Assets Found in 7 days" -aws --days 7
-    
-    navi tgroup --name "AWS Assets Privte IPs" -aws -priv
-    
+
+Create a Target group based on AWS assets private IPs
+
+    navi tgroup --name "AWS Assets Private IPs" -aws -priv
+
+Create a Target group based on AWS assets Public IPs
+
     navi tgroup --name "AWS Assets Public IPs" -aws -pub
