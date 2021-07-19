@@ -4,7 +4,7 @@
 
 # Command Options
 
-## Explore the Tenable.io API - 'navi api'
+## Explore the Tenable.io API - `navi api`
   In many cases, it is useful to see the data behind an api endpoint
   either to plan for automation and development or for troubleshooting
   an issue. Using the 'api' command allows you to send a 'GET' request to
