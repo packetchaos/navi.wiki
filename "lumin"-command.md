@@ -4,7 +4,7 @@ Asset Criticality is one of the most important aspects of any Risk Based vulnera
 
 # Command Options
 
-## Bulk Adjust ACRs based on a Tag - 'navi lumin'
+## Bulk Adjust ACRs based on a Tag - `navi lumin`
 
    * --acr -->            The new ACR value (1-10)
    * --c -->              The Tag Category to use
