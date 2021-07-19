@@ -1,4 +1,4 @@
-## Container Security Information - 'cs'
+## Container Security Information - `navi cs`
   * report TEXT    -->     Display Vulns of CVSS 7 or above by Container ID.
   * comply TEXT   -->      Check to see if your container complies with your Policy
 
