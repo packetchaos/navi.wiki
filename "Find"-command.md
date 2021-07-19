@@ -15,7 +15,7 @@ All of these answers are discoverable using the find command.  While it is not a
 
 # Command Options 
 
-## Find information - 'navi find'
+## Find information - `navi find`
 
   * creds  -->     Find Assets with Credential Issues using plugin 104410
   * cves TEXT  -->     Find Assets that have a given CVE
