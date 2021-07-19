@@ -4,6 +4,8 @@ The "display" command is helpful in getting basic information from Tenable.io. I
 
 # Command Options - "navi display <option>"
 
+## Display current Tenable.io information - `navi display`
+
   * scanners -->             List all of the Scanners</pre>
   * users         -->        List all of the Users
   * exclusions    -->        List all Exclusions
