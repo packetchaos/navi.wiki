@@ -4,7 +4,7 @@ The "agroup" command is used to create an Access Group which is used to restrict
 
 # Command Options
 
-## Create Access Groups by Tags or Agent Groups - 'navi agroup'
+## Create Access Groups by Tags or Agent Groups - `navi agroup`
 
    * --name TEXT   -->    Create an Access group with the following Name
    * -tag       -->       Create a Access Group by a Tag
