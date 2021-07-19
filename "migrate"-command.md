@@ -8,7 +8,7 @@ You will need an AWS account that has "Describe tags" and a pair of AWS API keys
 
 # Command Options
 
-### Migrate - Migrate AWS tags to Tenable.io 'navi migrate'
+### Migrate - Migrate AWS tags to Tenable.io `navi migrate`
 
 * --region  --> "Enter your region Ex: us-west-1"
 * --a  --> "Enter your AWS access Key"
