@@ -4,7 +4,7 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
 
 # Command Options
 
-## Delete an Object by an ID
+## Delete an Object by an ID - `navi delete`
 
   * agroup   -->   Delete an access group by UUID
   * asset   -->    Delete an Asset by Asset UUID
