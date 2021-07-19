@@ -4,7 +4,7 @@ The "add" command is used to import asset data from another source such as a CMD
 
 # Command Options
 
-### Add assets manually or via a CSV file - 'navi add'
+### Add assets manually or via a CSV file - `navi add`
 
 To add an asset you need an IP address; Everything else is optional.
 If you are going to use a CSV file you need to structure it in this order: IP, Mac, Hostname, FQDN.
