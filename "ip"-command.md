@@ -20,7 +20,7 @@ All of these questions are answerable using the 'ip' command to discover asset r
 
 # Command Options
 
-## IP address or UUID queries - 'navi ip'
+## IP address or UUID queries - `navi ip`
 NOTE: 6.4.14 and later support using a UUID in addition to IP addresses.
 
   * --plugin TEXT --> Find Details on a particular plugin ID
