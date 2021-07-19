@@ -12,7 +12,7 @@ This command requires the "navi smtp" command be run and your SMTP information i
 
 # Command Options 
 
-### Mail a report or an output of a command
+### Mail a report or an output of a command - `navi mail`
 
 * -latest -->      Mail a report of the latest scan: Same output as "report -latest"
 * -consec -->      Mail a report of the ConSec Summary: Same output as "list -containers"
