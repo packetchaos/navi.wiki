@@ -7,10 +7,8 @@ The "agroup" command is used to create an Access Group which is used to restrict
 ## Create Access Groups by Tags or Agent Groups - `navi agroup`
 
    * --name TEXT   -->    Create an Access group with the following Name
-   * -tag       -->       Create a Access Group by a Tag
    * --c TEXT     -->     Category name to use: requires --v and Value Name
    * --v TEXT    -->      Tag Value to use; requires --c and Category Name
-   * --group TEXT   -->   Create a Access Group based on a Agent Group
    * --user TEXT   -->    User you want to Assign to the Access Group
    * --usergroup TEXT --> User Group you want to assign to the Access Group
    * -scan        -->     Set Scan ONLY permission
@@ -19,14 +17,11 @@ The "agroup" command is used to create an Access Group which is used to restrict
 
 ### agroup examples
 
-    navi agroup --name "My New Group" -tag --c "OS" --v "Linux" --user username@yourdomain -scanview
+    navi agroup --name "My New Group" --c "OS" --v "Linux" --user username@yourdomain -scanview
     
-    navi agroup --name "My Other Group" --group "Linux" --usergroup "Linux Admins" -scan
+    
+# Recent Changes 7/22/2021
 
-# Limits
+The navi "agroup --group" command was removed.  Please use the "navi tag --group" command to convert your agent groups to a Tag and then use the Tag.  This change is meant to reduce complexity of updating the tag and updating the access group separately.  
 
-Currently all the options in navi for creating Access Groups use the Access Rules in Tenable.io which is limited to 1mb.  This turns out to be  about 1000 assets in most cases.
-
-# Potential Changes
-
-A tag option has been added to the Access Group endpoint.  Right now, if you use the "-tag" option, navi will grab the associated UUIDs from the DB and create an Access Group rule based on UUIDs.  This will eventually be changed to the "Tag" rule in Tenable.io, which will remove any limitations for the "-tag" option.  
+Previous tagging capability was limited to 1024 assets. There are no limits now. :)   
