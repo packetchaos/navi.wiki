@@ -31,3 +31,9 @@ Download Scan and import the scan into T.sc
   +  `navi scan bridge --un admin --pw password --host 192.168.0.10 --scanid XXX --repoid YY`
 
 Place script on a cron job or scheduled task to gain complete automation.  
+
+# Use Case Example
+
+Move Scan IDs 13, 5091 and 5057 from T.io to T.sc at 192.168.1.200 and use repo ID 54.
+
+    for i in 13 5057 5091; do navi scan bridge --un yourusername --pw yourpassword --host 192.168.1.200 --scanid $i --repoid 54; done
