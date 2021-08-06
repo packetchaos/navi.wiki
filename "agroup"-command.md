@@ -11,13 +11,14 @@ The "agroup" command is used to create an Access Group which is used to restrict
    * --v TEXT    -->      Tag Value to use; requires --c and Category Name
    * --user TEXT   -->    User you want to Assign to the Access Group
    * --usergroup TEXT --> User Group you want to assign to the Access Group
-   * -scan        -->     Set Scan ONLY permission
-   * -view       -->      Set View ONLY permission
-   * -scanview    -->     Set Scan AND View permissions
+   * -perm        -->     Options = ['scan', 'view', 'scanview']
+
 
 ### agroup examples
 
-    navi agroup --name "My New Group" --c "OS" --v "Linux" --user username@yourdomain -scanview
+    navi agroup --name "My New Group" --c "OS" --v "Linux" --user username@yourdomain -perm scanview
+
+    navi agroup --name "My New Group" --c "OS" --v "Linux" --usergroup "Linux Admins" -perm scan
     
     
 # Recent Changes 7/22/2021
