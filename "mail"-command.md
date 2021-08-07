@@ -4,7 +4,11 @@ There is a lot of useful information in navi that others on your team may benefi
 
 # Important Security note
 
-This capability is more of a proof-of-concept than a production capability and is not implemented with security as a focus.  If you are going to use it in production, create a dummy email account for navi to authenticate to for mailing out information.  
+This capability is more of a proof-of-concept than a production capability and is not implemented with security as a focus.  If you are going to use it in production, create a dummy email account for navi to authenticate to for mailing out information. 
+
+# Gmail
+
+This feature has only been tested with Gmail.  I suggest setting up a gmail account for navi if you are going to use this feature.  After creating your new account go into Security Settings and turn on 'less secure app access'.
 
 # Requirements
 
