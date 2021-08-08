@@ -1,3 +1,7 @@
+# Purpose
+
+The Purpose of the 'cs' command is to give you insight into container compliance or vulns over CVSS 7 on your containers.  You will need to use the 'navi display containers' command to get the docker ID or 'repo/image/tag' details to use the 'report' or 'comply' commands.
+
 ## Display Containers analyzed by Tenable
      
     navi display containers
