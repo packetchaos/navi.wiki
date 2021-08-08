@@ -22,6 +22,8 @@ Getting data out of Tenable.io is a crucial part of any VM program.  Navi has a 
    * compliance --> Export Compliance information into a CSV
      * --name TEXT --> Export Compliance data by the Audit file name.  Use navi display audits to get the exact name
      * --uuid TEXT --> Export All compliance data for a given UUID.  Use navi display assets to get an asset uuid
+   * group TEXT --> Export Agents by Group name - API limits 5000 Agents
+   * query TEXT --> Export data using a SQL query
    
 ### export examples
 
@@ -38,6 +40,8 @@ Getting data out of Tenable.io is a crucial part of any VM program.  Navi has a 
     navi export compliance --name CIS_CentOS_7_Server_L1_v3.0.0.audit
     
     navi export compliance --name CIS_CentOS_7_Server_L1_v3.0.0.audit --uuid 1a955d70-468e-4667-b558-e7559c5cec54
+
+    navi export query "select * from assets;"
 
 Export into a CSV, but include the ACR and AES of each asset.  This takes a bit of time.
     
