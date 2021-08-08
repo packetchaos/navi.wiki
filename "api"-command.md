@@ -17,7 +17,7 @@
    * users
 
 ## Options
-Options:
+
     * -raw              Return raw Json
     * --limit INTEGER   Change API Request Limit
     * --offset INTEGER  Change API Request Offset
