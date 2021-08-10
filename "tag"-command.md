@@ -18,6 +18,8 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
    * --cc TEXT   -->     Add a Tag to a new parent tag: Child Category
    * --cv TEXT   -->     Add a Tag to a new parent tag: Child Value
    * --scanid TEXT -->  Create a tag based on a scan ID
+   * --pipe TEXT  -->   Create a Tag based on a pipe from a 'navi find query -pipe'
+                   command
 
 # Examples
 
@@ -31,6 +33,21 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
     
     navi tag --c "Business Unit A" --v "Daily Scan - Prod" --scanid 1234
 
+## '--pipe' command details
+The 'pipe' command allows you to write your own quires to the navi DB and push the results into a tag.  The '-pipe' option in the 'find query' command returns the results as a list.  There is no error correction so you should only be looking for 'asset_uuid' in the vulns table, or 'uuid' in the assets table.  Use the where command in your SQL query to define what assets should be returned.
+
+The '--pipe' option in the 'tag' command accepts a list.  Using the linux backtic we can combine the two commands to use navi to our delight.
+
+### Pipe Example
+
+Use Case: Tag all assets with a Critical Vulnerability - "Severity Tags: Critical"
+
+    navi tag --c "Severity Tags" --v "Critical" --pipe "`navi find query -pipe "select asset_uuid from vulns where severity='critical';"`"
+
+Use Case: Tag a single asset
+
+    navi tag --c "Ownership" --v "Joe's Asset" --pipe "['c1ddce93-82d0-4a9c-a968-08c41ad99edd']"
+ 
 
 ### Note on Tagging assets
 If you created a new Tag you will need to run an update on the assets to download the new Tag relationships.
