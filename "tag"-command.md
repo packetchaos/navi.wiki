@@ -19,7 +19,8 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
    * --cv TEXT   -->     Add a Tag to a new parent tag: Child Value
    * --scanid TEXT -->  Create a tag based on a scan ID
    * --pipe TEXT  -->   Create a Tag based on a pipe from a 'navi find query -pipe'
-                   command
+   * --query TEXT --> Use a custom query to create a tag
+                   
 
 # Examples
 
@@ -32,6 +33,8 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
     navi tag --c "Corp Agents" --v "Agent Groups" --cc "Agent Group" --cv "Linux Agents"
     
     navi tag --c "Business Unit A" --v "Daily Scan - Prod" --scanid 1234
+
+    navi tag --c "My custom" --v "Query Tag" --query "select uuid from assets where aes >= 700;"
 
 ## '--pipe' command details
 The 'pipe' command allows you to write your own quires to the navi DB and push the results into a tag.  The '-pipe' option in the 'find query' command returns the results as a list.  There is no error correction so you should only be looking for 'asset_uuid' in the vulns table, or 'uuid' in the assets table.  Use the where command in your SQL query to define what assets should be returned.
@@ -48,10 +51,12 @@ Use Case: Tag a single asset
 
     navi tag --c "Ownership" --v "Joe's Asset" --pipe "['c1ddce93-82d0-4a9c-a968-08c41ad99edd']"
  
+### Note on Pipe command
+The pipe command is limited to 2000 uuids
 
 ### Note on Tagging assets
 If you created a new Tag you will need to run an update on the assets to download the new Tag relationships.
-This is especially important if you want to export using your newly created tag.
+This is especially important if you want to export using your newly created tag.  Give Tenable.io 90 seconds to process the tag before updating the database.
 
     navi update assets
 
