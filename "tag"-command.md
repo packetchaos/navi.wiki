@@ -52,7 +52,9 @@ Use Case: Tag a single asset
     navi tag --c "Ownership" --v "Joe's Asset" --pipe "['c1ddce93-82d0-4a9c-a968-08c41ad99edd']"
  
 ### Note on Pipe command
-The pipe command is limited to 2000 uuids
+The pipe command is limited to 2000 uuids and in versions after 6.22 is replaced by the '--query' command.
+
+    navi tag --c "Severity" --v "Critical" --query "select asset_uuid from vulns where severity='critical';"
 
 ### Note on Tagging assets
 If you created a new Tag you will need to run an update on the assets to download the new Tag relationships.
