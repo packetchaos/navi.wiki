@@ -23,4 +23,4 @@ Move the last 10 completed scans for each scan from Prod to the lab
 
 Move scan 13 to the lab
 
-    navi scan move --a 697cbb12a358606c673c95ccd8c8a8b23a2c7fe6cdfbc8kahsdkfhkashfdkasf --s 7457773f3d09c94e9c34308e8da54be9247ljajsdlfjlajsdflasldkfj -scanid 13
+    navi scan move --a 697cbb12a358606c673c95ccd8c8a8b23a2c7fe6cdfbc8kahsdkfhkashfdkasf --s 7457773f3d09c94e9c34308e8da54be9247ljajsdlfjlajsdflasldkfj --scanid 13
