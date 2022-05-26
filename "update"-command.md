@@ -35,3 +35,9 @@ Alternatively you can select which export you want to update.  This is helpful w
 # Security Implications
 
 Keep in mind that you are downloading very sensitive data.  It is recommended to harden and use encryption on the host that navi is running on. Alternatively, you can use docker as a deployment method which will destroy after you're finished.
+
+# Changing the Base URL
+
+By Default, navi points to https://cloud.tenable.com and all other commands append endpoints to this base URL.  Since Tenable created a FedCloud version of Tenable.io the ability to change the base URL was added after 6.8.1.
+    
+    navi update url "https://fedcloud.tenable.com"
