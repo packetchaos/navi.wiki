@@ -34,29 +34,40 @@ Vulns table - 'vulns'
     cves text
     score text
     exploit text
+    xrefs text
+    synopsis text 
+    see_also text
+    solution text
+    version text
+    description text
+    cvss3_base_score text
+    cvss3_temporal_score text
+    cvss_base_score text
+    cvss_temporal_score text
+    OSes text
     
 Assets Table - 'assets'
 
-    ip_address text,
-    hostname text,
-    fqdn text,
-    uuid text PRIMARY KEY,
-    first_found text,
-    last_found text, 
-    operating_system text,
-    mac_address text, 
-    agent_uuid text,
-    last_licensed_scan_date text,
-    network text,
-    acr text,
-    aes text,
-    aws_id text,
-    aws_ec2_instance_state text,
-    aws_ec2_name text,
-    aws_ec2_region text,
-    aws_availability_zone text,
-    gcp_instance_id text,
-    gcp_project_id text,
+    ip_address text
+    hostname text
+    fqdn text
+    uuid text PRIMARY KEY
+    first_found text
+    last_found text
+    operating_system text
+    mac_address text 
+    agent_uuid text
+    last_licensed_scan_date text
+    network text
+    acr text
+    aes text
+    aws_id text
+    aws_ec2_instance_state text
+    aws_ec2_name text
+    aws_ec2_region text
+    aws_availability_zone text
+    gcp_instance_id text
+    gcp_project_id text
     gcp_zone text
 
 Tags Table - 'tags'
