@@ -27,3 +27,7 @@
     navi was export -d
     
     navi was export -s
+
+# Recent Changes 8/17/2022
+
+The `navi was` command was removed from 7.0.1.  WAS use cases will be added at a later date.
