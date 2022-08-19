@@ -18,6 +18,7 @@ Getting data out of Tenable.io is a crucial part of any VM program.  Navi has a 
      * --v TEXT -->  Export bytag with the Tag Value; requires --c and Category Name
      * --ec TEXT --> Exclude tag from export with Tag Category; requires --ev
      * --ev TEXT -->  Exclude tag from export with Tag Value; requires --ec
+     * --severity [critical|high|medium|low|info] --> Download Vulnerabilities instead isolated by severity.
    * users --> Export User information
    * compliance --> Export Compliance information into a CSV
      * --name TEXT --> Export Compliance data by the Audit file name.  Use navi display audits to get the exact name
@@ -54,3 +55,7 @@ Export into a CSV via a Tag
 Export into a CSV via a Tag; but exclude a specific Tag.
 
     navi export bytag --c "OS" --v "Linux" --ec "OS" --ev "AWS"
+
+# Recent Changes 8/17/2022
+
+Some Exports were removed in 7.0.1 due to API changes.
