@@ -33,3 +33,7 @@ There are 24 core commands:
   * update     Update the local Navi repository - saved in your current dir
   * user       Enable, Disable or add users
   * usergroup  Create a user group or Add/remove a user from a user group
+
+# Recent Changes 8/17/2022
+
+Some commands were removed in 7.0.1 and others were consolidated.  The above list is the current core commands as of 7.0.1
