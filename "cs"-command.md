@@ -17,3 +17,7 @@ The Purpose of the 'cs' command is to give you insight into container compliance
     navi cs report  48b5124b2768
 
     navi cs comply 48b5124b2768
+
+# Recent Changes 8/17/2022
+
+The 'navi cs' commands were removed in 7.0.1 due to API changes.  Cloud Security and Container Security use-cases will be added at a later date
