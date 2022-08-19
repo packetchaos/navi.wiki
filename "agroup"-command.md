@@ -25,4 +25,8 @@ The "agroup" command is used to create an Access Group which is used to restrict
 
 The navi "agroup --group" command was removed.  Please use the "navi tag --group" command to convert your agent groups to a Tag and then use the Tag.  This change is meant to reduce complexity of updating the tag and updating the access group separately.  
 
-Previous tagging capability was limited to 1024 assets. There are no limits now. :)   
+Previous tagging capability was limited to 1024 assets. There are no limits now. :)
+
+# Recent Changes 8/17/22
+
+The agroup commands and commands supporting access groups where removed in 7.0.1.  Access Groups are being deprecated in T.io.   
