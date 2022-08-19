@@ -34,6 +34,7 @@ The "display" command is helpful in getting basic information from Tenable.io. I
   * audits  -->         Display Completed Audits
     * --name TEXT --> Display assets with compliance results for a given Audit file name
     * --uuid TEXT --> Display all compliance findings for the given UUID
+  * sla   --> Display current SLA
   
 ### Examples
     navi display scanners
@@ -49,3 +50,7 @@ The "display" command is helpful in getting basic information from Tenable.io. I
     navi display audits
     
     navi display audits --uuid 1a955d70-468e-4667-b558-e7559c5cec54
+
+# Recent Changes 8/17/2022
+
+Some Display commands were removed in 7.0.1 due to API changes
