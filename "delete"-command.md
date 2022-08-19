@@ -23,8 +23,6 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
 
     navi delete 1234 -scan
 
-    navi delete 4567 -agroup
-
     navi delete 8910 -tgroup
 
     navi delete 12345 -asset
@@ -32,7 +30,8 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
     navi delete 6789 -policy
     
     navi delete bytag OS:linux 
+ 
 
-## Note: 
+# Recent Changes 8/17/2022
 
-Assets that are deleted are not removed from the Tenable.io license per the Tenable.io licensing agreement.  Use the "navi network change" command to reduce the "Asset age-out" of a network to remove assets automatically from your license.  
+Some Delete commands were removed in 7.0.1 due to API changes.
