@@ -26,7 +26,8 @@ All of these answers are discoverable using the find command.  While it is not a
   * port  INT  -->    Find Assets with a given port open
   * query  TEXT -->    Find Assets with a given port open
   * scantime INT -->   Find Assets where a plugin fired
-  * webapp   -->   Find Potential Web Apps using plugin 1442 and 22964
+  * webapp  TEXT -->   Find Potential Web Apps using plugin 1442 and 22964
+  * xrefs  TEXT-->   Find Assets that have a Cross Reference Type and/or ID
 
 # Examples
 
