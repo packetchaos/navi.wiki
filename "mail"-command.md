@@ -39,3 +39,7 @@ Send the output of a Navi command using --message
 Send an CSV attachment
 
     navi mail --to "your@gmail.com" --subject "CSV Export" --message "See attached" --file "risk_report.csv"
+
+# Recent Changes 8/17/2022
+
+Navi mail was removed to from navi.  It was moved to another project of mine called willit.  This was to keep navi focused on T.io usecases.
