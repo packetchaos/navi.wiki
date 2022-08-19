@@ -15,6 +15,8 @@ When you're trying to chase down a vulnerability or addressing risk on a certain
   * What ports are open? `navi ip 192.168.128.100 --plugin 11219`
   * Who owns this asset(using Tags)? `navi ip 192.168.128.100 -details`
   * What are all of the "info" plugins on the asset? `navi ip 192.168.128.200 -info`
+  * What CVES are on the asset? `navi ip 192.168.1.1 -cves`
+  * what Audit files have run on this asset? `navi ip 0a0c0cdf-38a3-4725-9bef-dd191a34baf2 -audits`
     
 All of these questions are answerable using the 'ip' command to discover asset related information very quickly.  If you have duplicate IP address space you will need to use a UUID instead.  You can use `navi display assets` to get an asset's UUID.
 
