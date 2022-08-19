@@ -10,6 +10,7 @@ While the 'ip' command helps find unknown information on known assets.  The 'fin
   * What assets are running Docker? `navi find docker`
   * What assets have java vulnerabilities? `navi find name java`
   * What linux assets have splunk package installed? `navi find plugin 22869 --output "splunk"`
+  * What assets have CISA Known Exploits? `navi find xref "CISA"`
 
 All of these answers are discoverable using the find command.  While it is not a panacea at scale, it can help identify if the question at hand is worth your time to investigate.  To explain, if you run the `navi find port 21` command and find nothing vs finding 1000s, your action may change dramatically.
 
