@@ -21,7 +21,7 @@ This is the order the information is parsed so getting it incorrect will cause e
 # Examples
 
     navi add --ip "192.168.1.1" --mac "01:02:03:04:05:06" --netbios "Netbios Name" --fqdn "myfqdn@domain.local" --hostname "myhostname" --source "commandline"
+    
     navi add --ip "192.168.1.2"
 
-    
     navi add --file my_csv_file.csv --source "My source"
