@@ -25,6 +25,9 @@ Navi has a few reporting capabilities where a CSV is the output.  To extract thi
 
     docker run -it -p 8000:8000 silentninja/navi:latest /bin/bash
 
+### Mount the navi.db to the local host
+    docker run -it -p 8000:8000 --mount type=bind,source="$(pwd)",target=/usr/src/app silentninja/navi /bin/bash
+
 ### Extract Data from the Docker Container - Deprecated after 6.10.7
 To extract data from the container you need to run an http server.  Use the below built in command.
 
