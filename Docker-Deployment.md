@@ -25,10 +25,16 @@ Navi has a few reporting capabilities where a CSV is the output.  To extract thi
 
     docker run -it -p 8000:8000 silentninja/navi:latest /bin/bash
 
-### Extract Data from the Docker Container
+### Extract Data from the Docker Container - Deprecated after 6.10.7
 To extract data from the container you need to run an http server.  Use the below built in command.
 
     navi http
 
  * Navigate to the website: http://127.0.0.1:8000
  * Simply download the item you want by clicking on it.
+
+### Update
+
+* The "navi http" command was removed in version 7.0.0 and beyond. To extract data please use the below command instead
+
+    python3 -m http.server
