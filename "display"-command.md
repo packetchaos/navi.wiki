@@ -4,7 +4,7 @@ The "display" command is helpful in getting basic information from Tenable.io. I
 
 # Command Options
 
-## Display current Tenable.io information - `navi display`
+## Display current Tenable.io information - `navi explore info`
 
   * scanners -->             List all of the Scanners</pre>
   * users         -->        List all of the Users
@@ -37,20 +37,24 @@ The "display" command is helpful in getting basic information from Tenable.io. I
   * sla   --> Display current SLA
   
 ### Examples
-    navi display scanners
+    navi explore info scanners
 
-    navi display running
+    navi explore info running
 
-    navi display nnm
+    navi explore info nnm
     
-    navi display usergroup --membership 192939
+    navi explore info usergroup --membership 192939
     
-    navi display audits --name CIS_CentOS_7_Server_L1_v3.0.0.audit --uuid 1a955d70-468e-4667-b558-e7559c5cec54
+    navi explore info audits --name CIS_CentOS_7_Server_L1_v3.0.0.audit --uuid 1a955d70-468e-4667-b558-e7559c5cec54
     
-    navi display audits
+    navi explore info audits
     
-    navi display audits --uuid 1a955d70-468e-4667-b558-e7559c5cec54
+    navi explore info --uuid 1a955d70-468e-4667-b558-e7559c5cec54
 
 # Recent Changes 8/17/2022
 
 Some Display commands were removed in 7.0.1 due to API changes
+
+# Recent Changes 4/24/2024
+
+The command "navi display" changed to "navi explore info" in navi 8.2.1.
