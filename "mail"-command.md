@@ -12,11 +12,11 @@ While there should be no reason this feature can not work with other mail provid
 
 # Requirements
 
-This command requires the "navi smtp" command be run and your SMTP information inputted.
+This command requires the "navi config smtp" command be run and your SMTP information inputted.
 
 # Command Options 
 
-### Mail a report or an output of a command - `navi mail`
+### Mail a report or an output of a command - `navi action mail`
 
 * --message -->         Email a custom message for automation. Concatenate a navi command.
 * --to -->              Email address to send to
@@ -26,20 +26,24 @@ This command requires the "navi smtp" command be run and your SMTP information i
 
 # Examples
 
-    navi mail --latest --to "your@email.com" --subject "This is my subject line" 
+    navi action mail --latest --to "your@email.com" --subject "This is my subject line" 
 
 Send a Special note to support automation
 
-    navi mail --to "your@email.com" --subject "navi automation note" --message "Download Finished"
+    navi action mail --to "your@email.com" --subject "navi automation note" --message "Download Finished"
 
 Send the output of a Navi command using --message
 
-    navi mail --to "your@email.com" --subject "WAS Report" --message "`navi was --sd 35b54d95-f1b5-40f1-a98e-4f4c82a2a719`"
+    navi action mail --to "your@email.com" --subject "WAS Report" --message "`navi was --sd 35b54d95-f1b5-40f1-a98e-4f4c82a2a719`"
 
 Send an CSV attachment
 
-    navi mail --to "your@gmail.com" --subject "CSV Export" --message "See attached" --file "risk_report.csv"
+    navi action mail --to "your@gmail.com" --subject "CSV Export" --message "See attached" --file "risk_report.csv"
 
 # Recent Changes 8/17/2022
 
 Navi mail was removed to from navi.  It was moved to another project of mine called willit.  This was to keep navi focused on T.io usecases.
+
+# Recent Changes 4/24/25
+
+The command "navi mail" was brought back to navi and changed to "navi action mail" to unlock alerting in navi version 8.2.1
