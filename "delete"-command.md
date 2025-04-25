@@ -4,7 +4,7 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
 
 # Command Options
 
-## Delete an Object by an ID - `navi delete`
+## Delete an Object by an ID - `navi action delete`
 
   * agroup   -->   Delete an access group by UUID
   * asset   -->    Delete an Asset by Asset UUID
@@ -21,17 +21,21 @@ The "delete" command is pretty obvious; it helps clean up mistakes or remove ite
 
 ### delete examples
 
-    navi delete 1234 -scan
+    navi action delete 1234 -scan
 
-    navi delete 8910 -tgroup
+    navi action delete 8910 -tgroup
 
-    navi delete 12345 -asset
+    navi action delete 12345 -asset
 
-    navi delete 6789 -policy
+    navi action delete 6789 -policy
     
-    navi delete bytag OS:linux 
+    navi action delete bytag OS:linux 
  
 
 # Recent Changes 8/17/2022
 
 Some Delete commands were removed in 7.0.1 due to API changes.
+
+# Recent Changes 4/24/2025
+
+The command 'navi delete' converted to 'navi action delete' in navi 8.2.1 on 4/24/25
