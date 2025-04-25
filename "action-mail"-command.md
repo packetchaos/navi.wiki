@@ -8,7 +8,7 @@ This capability is more of a proof-of-concept than a production capability and i
 
 # Gmail
 
-While there should be no reason this feature can not work with other mail providers; I've only tested with Gmail.  So, I might suggest setting up a gmail account for navi if you are going to use this feature.  After creating your new account go into Security Settings and turn on 'less secure app access'. In the future, I will look to incorporate OAUTH 2.0.  
+GMail accounts no longer work with CLI tools like navi.  I found that GMX will work and I use that for my navi alerting.
 
 # Requirements
 
