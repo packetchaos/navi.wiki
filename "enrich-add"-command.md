@@ -1,6 +1,6 @@
 # Purpose
 
-The "add" command is used to import asset data from another source such as a CMDB.  This can help reduce broad sweeping subnet scans if the focus of the scan is narrow such as a department or Business Unit. 
+The "enrich add" command is used to import asset data from another source such as a CMDB.  This can help reduce broad sweeping subnet scans if the focus of the scan is narrow such as a department or Business Unit. 
 
 # Command Options
 
@@ -28,4 +28,4 @@ This is the order the information is parsed so getting it incorrect will cause e
 
 # Recent Changes
 
-The command 'navi add' converted to 'navi enrich add' in navi 8.2.1 on 4/24/25
+The command 'navi add' changed to 'navi enrich add' in navi 8.2.1 on 4/24/25
