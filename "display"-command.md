@@ -1,6 +1,6 @@
 # Purpose
 
-The "display" command is helpful in getting basic information from Tenable.io. It is also great for confirming a change you made using navi.  For instance, if you added a user, is the user enabled?  
+The "explore info" command is helpful in getting basic information from Tenable.io. It is also great for confirming a change you made using navi.  For instance, if you added a user, is the user enabled?  
 
 # Command Options
 
