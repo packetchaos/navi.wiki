@@ -1,6 +1,6 @@
 # Purpose
 
-The "agroup" command is used to create an Access Group which is used to restrict access to a group of assets. Grouping is the theme when trying to influence positive change in a risk based vulnerability management program.  Since Tagging is the natural way to group assets, it only makes since to add those to access groups for limiting access or keeping remediatiors in their lane.
+The "access-group" command is used to create an Access Group which is used to restrict access to a group of assets. Grouping is the theme when trying to influence positive change in a risk based vulnerability management program.  Since Tagging is the natural way to group assets, it only makes since to add those to access groups for limiting access or keeping remediatiors in their lane.
 
 # Command Options
 
