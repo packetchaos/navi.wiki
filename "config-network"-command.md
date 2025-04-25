@@ -21,12 +21,12 @@ Networks in Tenable.io have two main purposes; to separate assets due to overlap
 
 Change the Asset Age out of a network
 
-    navi network change 01eecc49-441b-473e-ae7c-51ffd5c177f7 --age 7
+    navi config network change 01eecc49-441b-473e-ae7c-51ffd5c177f7 --age 7
 
 Display assets in a network
     
-    navi network display --net 01eecc49-441b-473e-ae7c-51ffd5c177f7
+    navi config network display --net 01eecc49-441b-473e-ae7c-51ffd5c177f7
 
 Move assets from one network to another by tag
 
-    navi network move --net 01eecc49-441b-473e-ae7c-51ffd5c177f7 --c "my tag category" --v "my tag value" --source 00000000-0000-0000-0000-000000000000
+    navi config network move --net 01eecc49-441b-473e-ae7c-51ffd5c177f7 --c "my tag category" --v "my tag value" --source 00000000-0000-0000-0000-000000000000
