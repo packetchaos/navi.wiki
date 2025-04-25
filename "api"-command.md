@@ -20,12 +20,15 @@
 
 #Examples
 
-    navi api /scans 
+    navi explore api /scans 
 
-    navi api /scanners
+    navi explore api /scanners
     
-    navi api /users
+    navi explore api /users
     
-    navi api /workbenches/assets
+    navi explore api /workbenches/assets
 
-    navi api /scans -raw
+    navi explore api /scans -raw
+
+# Recent Changes
+The command 'navi api' changed to 'navi exolore api' in navi 8.2.1+ - 4/24/2025
