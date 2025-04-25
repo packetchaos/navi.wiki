@@ -25,3 +25,7 @@ This is the order the information is parsed so getting it incorrect will cause e
     navi enrich add --ip "192.168.1.2"
 
     navi enrich add --file my_csv_file.csv --source "My source"
+
+# Recent Changes
+
+The command 'navi add' converted to 'navi enrich add' in navi 8.2.1 on 4/24/25
