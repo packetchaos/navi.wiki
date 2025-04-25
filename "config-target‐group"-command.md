@@ -4,7 +4,7 @@ Target groups are an additional way to scan a group of assets.  However, it is c
 
 # Command Options
 
-## Create Target Groups by Cloud Connector or IPs - 'navi tgroup'
+## Create Target Groups by Cloud Connector or IPs - 'navi config target-group'
 
 * --name  TEXT -->       Create Target Group with the following Name
 * --ip   TEXT -->        Create Target Group by Ip(s) or subnet(s) separated by coma
@@ -20,20 +20,20 @@ Target groups are an additional way to scan a group of assets.  However, it is c
 
 Create a Target group by a Group of IP addresses or subnets
 
-    navi tgroup --name "By IP" --ip "192.168.128.0/24, 192.168.56.1"
+    navi config target-group --name "By IP" --ip "192.168.128.0/24, 192.168.56.1"
 
 Create a target group based on AWS Assets found by the connector in the last 7 days
 
-    navi tgroup --name "AWS Assets Found in 7 days" -aws --days 7
+    navi config target-group --name "AWS Assets Found in 7 days" -aws --days 7
 
 Create a Target group based on AWS assets private IPs
 
-    navi tgroup --name "AWS Assets Private IPs" -aws -priv
+    navi config target-group --name "AWS Assets Private IPs" -aws -priv
 
 Create a Target group based on AWS assets Public IPs
 
-    navi tgroup --name "AWS Assets Public IPs" -aws -pub
+    navi config target-group --name "AWS Assets Public IPs" -aws -pub
 
 Migrate all of your Target Groups into Tags with the following format "target group type":"target group name"
 
-    navi tgroup -migrate
+    navi config target-group -migrate
