@@ -4,7 +4,7 @@ There are two commands that will help you get access to the database. There is n
 
 ## Display Database results to a given query
 
-    navi find query "<your query>"
+    navi explore data query "<your query>"
 
 ## Export Database results to a given query
 
@@ -121,7 +121,7 @@ Was Table - 'apps'
 ### Give me everything in the asset table
 Find Command
 
-    navi find query "select * from assets;"
+    navi explore data query "select * from assets;"
 
 Export Command
 
@@ -130,16 +130,16 @@ Export Command
 ### Give me everything in the vulns table
 Find Command
 
-    navi find query "select * from vulns;"
+    navi explore data query "select * from vulns;"
 
 Export Command
 
     navi export query "select * from vulns;"
  
 ### IP, mac, fqdn by plugin ID 19506
-Use the find command first
+Use the explore data command first
 
-    navi find query "SELECT vulns.asset_ip, assets.fqdn, assets.mac_address 
+    navi explore data query "SELECT vulns.asset_ip, assets.fqdn, assets.mac_address 
     FROM vulns 
     LEFT OUTER JOIN assets 
     ON assets.ip_address = vulns.asset_ip where vulns.plugin_id='19506';"
@@ -154,7 +154,7 @@ Then you can export.  The columns will follow the order of your select statement
 ### IP, mac, fqdn by plugin ID 19506 but not 11219
 Find command
 
-    navi find query "SELECT vulns.asset_ip, assets.fqdn, assets.mac_address 
+    navi explore data query "SELECT vulns.asset_ip, assets.fqdn, assets.mac_address 
     FROM vulns 
     LEFT OUTER JOIN assets 
     ON assets.ip_address = vulns.asset_ip where vulns.plugin_id='19506' 
@@ -180,8 +180,8 @@ Export command
 ### Count Vulns or Assets using SQL
 Asset Total
 
-    navi find query "select count(uuid) from assets;"
+    navi explore data query "select count(uuid) from assets;"
 
 Vulnerability Total
 
-    navi find query "select count(*) from vulns where severity !='info';"
+    navi explore data query "select count(*) from vulns where severity !='info';"
