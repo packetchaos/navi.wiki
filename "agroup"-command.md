@@ -16,9 +16,9 @@ The "agroup" command is used to create an Access Group which is used to restrict
 
 ### agroup examples
 
-    navi agroup --name "My New Group" --c "OS" --v "Linux" --user username@yourdomain -perm scanview
+    navi config access-group --name "My New Group" --c "OS" --v "Linux" --user username@yourdomain -perm scanview
 
-    navi agroup --name "My New Group" --c "OS" --v "Linux" --usergroup "Linux Admins" -perm scan
+    navi config access-group --name "My New Group" --c "OS" --v "Linux" --usergroup "Linux Admins" -perm scan
     
     
 # Recent Changes 7/22/2021
@@ -29,4 +29,8 @@ Previous tagging capability was limited to 1024 assets. There are no limits now.
 
 # Recent Changes 8/17/22
 
-The agroup commands and commands supporting access groups where removed in 7.0.1.  Access Groups are being deprecated in T.io.   
+The agroup commands and commands supporting access groups where removed in 7.0.1.  Access Groups are being deprecated in T.io.  
+
+# Recent Changes 4/24/25
+
+The agroup command changed to navi config access-group to make it more understandable and readable. 
