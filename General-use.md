@@ -2,11 +2,11 @@
 Before you begin you need the Keys! The program will continue to error out without valid API keys.
 Note: The keys will not show up on the screen; similar to a password prompt; unless you use the `-clear` option.
 
-    navi keys
+    navi config keys
 
 Alternatively, to support automation, you can add your keys with a single command
 
-    navi keys --a your-access-key  --s your-secret-key
+    navi config keys --a your-access-key  --s your-secret-key
 
 There are 24 core commands:
   * access -->    Change Access Control Permissions
