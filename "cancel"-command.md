@@ -4,7 +4,7 @@ Sometimes you may need to cancel an export.
 
 # Command Options
 
-## Cancel an Export - `navi cancel`
+## Cancel an Export - `navi action cancel`
 
   * -a -->     Cancel an Asset export
   * -v -->     Cancel an Vulnerability Export
