@@ -4,7 +4,7 @@
 
 # Command Options
 
-## Explore the Tenable.io API - `navi api`
+## Explore the Tenable.io API - `navi explore api`
 
   Enter in a API endpoint and get a pretty print json output.  Try some of the below endpoints:
  
