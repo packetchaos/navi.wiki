@@ -9,7 +9,7 @@ in Cyber Exposure or Vulnerability Management.
     *** Use of this tool is subject to the terms and conditions identified below,
         and is not subject to any license agreement you may have with Tenable ***
 
-Tenable.io has a 5000 record limit so navi utilizes the Export APIs, and all data is stored in a local SQLite DB in the directory where navi is run.
+Navi utilizes the Tenable Export APIs and all data is stored in a local SQLite DB in the directory where navi is run.
 
 With over 100 commands, navi can be used to automate and enrich VM and Asset data to provide more accurate reporting or help support more advanced use-cases.
 
@@ -31,7 +31,7 @@ With over 100 commands, navi can be used to automate and enrich VM and Asset dat
 
 + Enhancing Tenable.io Data
     - Tag assets for better reporting
-    - Adjust ACR values for more accurate risk in Lumin
+    - Adjust ACR values for more accurate risk in Tenable One
     - Tag Agent Groups for better reporting
     - Migrate AWS tags to Tenable.io for Business Unit Reporting
 
