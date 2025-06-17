@@ -2,14 +2,12 @@
 A command-line tool which leverages the Tenable.io API to automate common tasks
 in Cyber Exposure or Vulnerability Management.
 
-    *** This Tool is supported via Github Issues; Please be verbose when submitting an issue. ***
-
-    *** This tool is not an officially supported Tenable project ***
+    *** This Tool is supported by Songbird Systems with a support contract. Reach out to them: support@songbirdsystems.com ***
 
     *** Use of this tool is subject to the terms and conditions identified below,
         and is not subject to any license agreement you may have with Tenable ***
 
-Navi utilizes the Tenable Export APIs and all data is stored in a local SQLite DB in the directory where navi is run.
+Navi utilizes the Tenable Export APIs and all data is stored in a local SQLite DB in the directory where navi is ran.
 
 With over 100 commands, navi can be used to automate and enrich VM and Asset data to provide more accurate reporting or help support more advanced use-cases.
 
