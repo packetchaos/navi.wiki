@@ -5,21 +5,47 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
 
 ## Tag assets by Plugin Name, or Plugin ID - 'navi enrich tag'
 
-   * --c TEXT -->         Create a Tag with this Category - Required
-   * --v TEXT -->         Create a Tag with this Value - Required
-   * --d TEXT -->         Create a description for your Tag - Optional (TEXT"
-   * --plugin TEXT -->    Define a Tag by a plugin ID - Optional (TEXT)
-   * --name TEXT -->      Define a tag by text found in a plugin Name - Optional (TEXT)
-   * --group TEXT -->     Define a tag by a Agent Group Name - Optional (TEXT)
-   * --output TEXT -->  Create a Tag based on the text in the output. Requires --plugin
-   * --port TEXT   -->  Create a Tag based on Assets that have a port open
-   * --file TEXT -->    Create a Tag based on IPs in a CSV file
-   * --scantime TEXT --> Create a Tag for assets that took longer than supplied minutes
-   * --cc TEXT   -->     Add a Tag to a new parent tag: Child Category
-   * --cv TEXT   -->     Add a Tag to a new parent tag: Child Value
-   * --scanid TEXT -->  Create a tag based on a scan ID
-   * --query TEXT --> Use a custom query to create a tag
-                   
+   * --c -->               Create a Tag with the following Category name
+                         [required]
+   * --v -->               Create a Tag Value; requires --c and Category Name or
+                          UUID  [required]
+   * --d -->               Description for your Tag
+   * --cve -->             Tag based on a CVE ID
+   * --cpe -->             Tag based on a CPE
+   * --plugin -->          Create a tag by plugin ID
+   * --output -->          Create a Tag based on the text in the output.
+                          Requires --plugin
+   * --name -->            Create a Tag by the text found in the Plugin Name
+   * --group -->           Create a Tag based on a Agent Group
+   * --xrefs -->           Tag by Cross References like CISA
+   * --xid, --xref-id -->  Specify a Cross Reference ID
+   * --route_id -->        Tag assets by a Route ID in the vuln_route table.
+   * --port -->            Create a Tag based on Assets that have a
+                          vulnerability on a port.
+   * --file -->            Create a Tag based on IPs in a CSV file.
+   * --scantime -->        Create a Tag for assets that took longer than
+                          supplied minutes
+   * --scanid -->          Create a tag by Scan ID
+   * --histid -->          Focus on a specific scan history; Requires --scanid
+   * --query -->           Use a custom query to create a tag.
+   * --manual -->          Tag assets manually by supplying the UUID
+   * --missed -->          Tag Agents that missed authentication in given number
+                          of days
+   * --byadgroup -->       Create Tags based on AD groups in a CSV
+   * -regexp         -->       Use a Regular expression instead of a text search;
+                          requires another option
+   * -tone       -->           Create TONE Tag instead of a TVM tag
+   * --by_tag -->          Create a tag based off another Tag- 'category:value'
+   * --by_cat -->          Create a tag by text or regexp in the value field of
+                          another tag or group of tags
+   * --by_val -->          Create a tag by text or regexp in the category field
+                          of another tag or group of tags
+   * --cc -->              Add a Tag to a new parent tag: Child Category
+   * --cv -->              Add a Tag to a new parent tag: Child Value
+   * -all    -->               Change Default Match rule of 'or' to 'and' when
+                          creating parent/child tag relationships
+   * -remove       -->         Remove this tag from all assets to support ephemeral
+                          asset tagging
 
 # Examples
 
@@ -35,6 +61,8 @@ Tagging is a key component of a Risk Based vulnerability management program.  Us
 
     navi enrich tag --c "My custom" --v "Query Tag" --query "select uuid from assets where aes >= 700;"
 
+    navi enrich tag --c "my tag on a tag" --v "Example" --name java --by_val "my search value"
+
 
 ### Query Example
 
@@ -46,10 +74,6 @@ Use Case: Tag a single asset
 
     navi enrich tag --c "Ownership" --v "Joe's Asset" --manual "c1ddce93-82d0-4a9c-a968-08c41ad99edd"
  
-### Note on Pipe command
-The pipe command is limited to 2000 uuids and in versions after 6.5.22 is replaced by the '--query' command.
-
-    navi enrich tag --c "Severity" --v "Critical" --query "select asset_uuid from vulns where severity='critical';"
 
 ### Note on Tagging assets
 If you created a new Tag you will need to run an update on the assets to download the new Tag relationships.
