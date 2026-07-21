@@ -1,38 +1,44 @@
-# navi - The Tenable.io Swiss Army Knife
-A command-line tool which leverages the Tenable.io API to automate common tasks
-in Cyber Exposure or Vulnerability Management.
+# navi
 
-    *** This Tool is supported by Songbird Systems with a support contract. 
-        Reach out to them: support@songbirdsystems.com ***
+**A Deterministic Agentic Engine and CLI for Exposure Management.**
+Built on Tenable. Grounded in your data. Reproducible by design.
 
-    *** Use of this tool is subject to the terms and conditions identified below,
-        and is not subject to any license agreement you may have with Tenable ***
+navi turns your Tenable exposure data into something an AI agent — or an engineer at a
+terminal — can act on with confidence. It syncs Tenable Vulnerability Management, Tenable One,
+and Tenable WAS into a local, queryable database, exposes every capability as a real tool, and
+ships a pack of expert agents (**the Hounds**) that hunt specific classes of exposure.
 
-Navi utilizes the Tenable Export APIs and all data is stored in a local SQLite DB in the directory where navi is ran.
+New here? Start with **[[Deterministic Agentic Engine]]** for the "why," then **[[Install Navi]]**
+and **[[Getting Started]]** for the "how."
 
-With over 100 commands, navi can be used to automate and enrich VM and Asset data to provide more accurate reporting or help support more advanced use-cases.
+## The four pillars
 
-## Broad use-cases for navi
-+  Automation - Use simple commands to automate common tasks
-    - Scanning from the command-line
-    - Remediation scanning - Single plugin/Vuln
-    - Changing ACR values using Tags
-    - Tagging assets based on plugin detections
-    - Scheduling CSV Exports
-    - Disable/Enable users
+- **[[CLI Reference]]** — the deterministic engine: sync Tenable into `navi.db`, then query, tag,
+  calibrate ACR, scan, export, and remediate with single commands.
+- **[[MCP Server]]** — exposes the engine to any MCP-capable AI (Claude and others) as typed
+  tools, behind a write-gate so reads are always safe and actions are opt-in.
+- **[[Skills]]** — packaged best-practice playbooks that teach an agent *how to drive navi well*.
+- **[[The Hounds]]** — a pack of exposure-management agents, each trained on one kind of hunt.
 
-+ Exploring Vulnerability and Asset data
-    - Search for open ports
-    - Search for CVEs 
-    - Search for plugins that fired
-    - Search for compliance results
-    - Find Docker containers or unknown webapps
+## Quick links
 
-+ Enhancing Tenable.io Data
-    - Tag assets for better reporting
-    - Adjust ACR values for more accurate risk in Tenable One
-    - Tag Agent Groups for better reporting
-    - Migrate AWS tags to Tenable.io for Business Unit Reporting
+| I want to… | Go to |
+|------------|-------|
+| Understand the concept | [[Deterministic Agentic Engine]] |
+| Install navi | [[Install Navi]] · [[Docker Deployment]] |
+| Run my first commands | [[Getting Started]] |
+| Give an AI access to navi | [[MCP Server]] |
+| Hunt a specific exposure | [[The Hounds]] |
+| Look up a command | [[CLI Reference]] |
+| Email a report | [[Emailing Reports]] |
+| Run a command across hosts | [[Remote Execution]] |
+| Fix something | [[Troubleshooting]] |
 
+## What navi works with
 
+Tenable Vulnerability Management (Tenable.io), Tenable One / Exposure Management, and Tenable WAS.
+navi is battle-tested at scale — it has ingested tenants with **1.5M+ assets and 160M+
+vulnerabilities** into `navi.db`, with plugin queries returning in seconds. FedRAMP tenants are
+supported via URL configuration.
 
+navi is released under the **MIT License**.

@@ -1,12 +1,31 @@
-# Download Navi from PyPI - navi-pro
+# Install Navi
 
-## Prepare your Machine
- * Install [Python3](https://realpython.com/installing-python/)
- 
-## Install Navi using pip
+navi is published on PyPI as **navi-pro** and needs **Python 3.9+** (3.12 recommended).
 
-    pip3 install navi-pro
+## Prepare your machine
 
-## Uninstall Navi using pip
+Install [Python 3](https://realpython.com/installing-python/).
 
-    pip3 uninstall navi-pro
+## Install with pip
+
+```bash
+pip3 install navi-pro
+```
+
+## Upgrade
+
+```bash
+pip3 install --upgrade navi-pro
+```
+
+## Uninstall
+
+```bash
+pip3 uninstall navi-pro
+```
+
+## Next steps
+
+- [[Getting Started]] — add your keys and run the first sync
+- [[Docker Deployment]] — run navi (and the MCP server) in a container
+- [[Deterministic Agentic Engine]] — what navi is and why
